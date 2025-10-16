@@ -1,0 +1,44 @@
+body {
+    background-color: rgb(221, 221, 141);
+    text-align: center;
+    
+}
+
+nav{
+    grid-area: n;
+    text-decoration: none;
+    text-align: left;
+}
+
+header {
+    grid-area: h;
+}
+
+aside {
+    grid-area: a;
+}
+
+footer {
+    grid-area: f;
+}
+
+nav {
+    grid-area: n;
+}
+
+article {
+    grid-area: ar;
+}
+
+main {
+    padding: 20px;
+    margin: 20px;
+    background-color: aliceblue;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+
+}
+
+img {
+    margin: 200px;
+}
